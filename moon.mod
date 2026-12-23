@@ -1,9 +1,9 @@
 name = "gmlewis/sha256"
 
-version = "0.18.3"
+version = "0.18.4"
 
 import {
-  "gmlewis/base64@0.16.15",
+  "gmlewis/base64@0.16.16",
 }
 
 readme = "README.md"
